@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Push-ups counter
 
 A really small Windows app that counts your push-ups and times your horse stance, so you can train next to your PC and see your progress.
@@ -49,3 +50,14 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
 The app is created at `build\PushUps.exe`.
+=======
+# Push-ups
+
+A tiny Windows app that counts push-ups and times horse stance holds.
+It saves your history and shows your progress in charts.
+Just having it open reminds me to exercise a bit more every day.
+
+## Download
+Get PushUps.exe from the Releases page and double-click it.
+Works on 64-bit Windows 10 and 11.
+>>>>>>> 07455116022bc3500ac8264ba57366f59ffbed6d
