@@ -259,7 +259,7 @@ namespace PushUps
             }
             catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)
             {
-                Say("Not saved, file in use", Theme.Accent);
+                Say(ex is DirectoryNotFoundException ? "Not saved, folder is missing" : "Not saved, file in use", Theme.Accent);
                 return false;
             }
         }
@@ -393,12 +393,6 @@ namespace PushUps
             pin.ToolTip = on ? "On top of other windows" : "Keep on top";
             AutomationProperties.SetName(pin, on ? "Stop keeping on top" : "Keep on top");
             settings.Set("pinned", on ? "1" : "0");
-        }
-
-        public void BringUp()
-        {
-            if (WindowState == WindowState.Minimized) WindowState = WindowState.Normal;
-            Activate();
         }
 
         // ---------- keyboard ----------

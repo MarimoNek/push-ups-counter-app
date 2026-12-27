@@ -128,7 +128,10 @@ namespace PushUps
         }
     }
 
-    /// <summary>Window position and last choices. Losing them costs nothing but a click.</summary>
+    /// <summary>
+    /// Window position, last choices and the chosen history folder. If they get lost the app
+    /// simply asks for the folder again; the history itself is not in here.
+    /// </summary>
     class Settings
     {
         readonly string file;

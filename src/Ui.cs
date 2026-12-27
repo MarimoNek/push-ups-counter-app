@@ -278,6 +278,13 @@ namespace PushUps
         }
 
         protected virtual void OnDragged() { }
+
+        /// <summary>Opening the app a second time brings the first window forward.</summary>
+        public void BringUp()
+        {
+            if (WindowState == WindowState.Minimized) WindowState = WindowState.Normal;
+            Activate();
+        }
     }
 
     static class Native

@@ -42,11 +42,12 @@ namespace PushUps
 
     class PushUpExercise : Exercise
     {
+        public const string FileName = "pushups.csv";
         static readonly double[] Tops = { 1, 1.2, 1.6, 2, 3, 4, 5, 6, 8, 10 };
 
         public PushUpExercise(string folder)
         {
-            History = new Store(Path.Combine(folder, "pushups.csv"), "time,reps");
+            History = new Store(Path.Combine(folder, FileName), "time,reps");
             Name = "Push-ups";
             FieldHint = "reps";
             FieldLength = 4;
@@ -84,6 +85,7 @@ namespace PushUps
 
     class HorseStanceExercise : Exercise
     {
+        public const string FileName = "horse-stance.csv";
         const int Minute = 60, Hour = 3600;
         static readonly int[] Tops =
         {
@@ -93,7 +95,7 @@ namespace PushUps
 
         public HorseStanceExercise(string folder)
         {
-            History = new Store(Path.Combine(folder, "horse-stance.csv"), "time,seconds");
+            History = new Store(Path.Combine(folder, FileName), "time,seconds");
             Name = "Horse stance";
             FieldHint = "sec";
             FieldLength = 5;
